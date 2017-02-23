@@ -4,12 +4,8 @@ Welcome to the [bhaa-racetec wiki](https://github.com/emeraldjava/bhaa-racetec/w
 
 ![Racetec race menu](https://github.com/emeraldjava/bhaa-racetec/wiki/images/menu/race.PNG)
 
-![Racetec result menu](/images/menu/results.PNG)
+![Racetec result menu](https://github.com/emeraldjava/bhaa-racetec/wiki/images/menu/results.PNG)
 
-![Racetec interface menu]({{site.baseurl}}/images/menu/interface.PNG)
+![Racetec interface menu](https://github.com/emeraldjava/bhaa-racetec/wiki/images/menu/interface.PNG)
 
-![Racetec help menu](https://github.com/emeraldjava/bhaa-racetec/wiki/./images/menu/help.PNG)
-
-https://github.com/emeraldjava/bhaa-racetec/wiki
-
-https://github.com/emeraldjava/bhaa-racetec/wiki/images/menu/race.PNG
+![Racetec help menu](https://github.com/emeraldjava/bhaa-racetec/wiki/images/menu/help.PNG)
