@@ -3,14 +3,14 @@ Welcome to the [bhaa-racetec wiki](https://github.com/emeraldjava/bhaa-racetec/w
 This is intended to be a short guide on how the BHAA use the Racetec software for managing and verify the chip timing results at our races. It will outline the basic pre-race event setup and importing of runner details, the setting of start times and processing of raw times and finally the verification of results and printing of reports.
 
 * Race Setup
- * Enquiries
- * [Runner Import](/RunnerImport.md)
+ * [Enquiries](https://github.com/emeraldjava/bhaa-racetec/wiki/Enquires)
+ * [Runner Import](https://github.com/emeraldjava/bhaa-racetec/wiki/RunnerImport)
  * Pre-race checks
 * Recording Times
  * Start Times  
  * ReadCom
  * Manual Record Times
-* Reports
+* [Reports](https://github.com/emeraldjava/bhaa-racetec/wiki/Enquires)
  * Individual
  * Teams
  * Age Categories
