@@ -4,7 +4,7 @@ This is intended to be a short guide on how the BHAA use the Racetec software fo
 
 * Race Setup
  * Enquiries
- * Runner Import
+ * [Runner Import](/RunnerImport.md)
  * Pre-race checks
 * Recording Times
  * Start Times  
