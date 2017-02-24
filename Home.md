@@ -10,7 +10,7 @@ This is intended to be a short guide on how the BHAA use the Racetec software fo
  * Start Times  
  * ReadCom
  * [Manual Times](https://github.com/emeraldjava/bhaa-racetec/wiki/ManualTimes)
-* [Reports](https://github.com/emeraldjava/bhaa-racetec/wiki/Enquires)
+* [Reports](https://github.com/emeraldjava/bhaa-racetec/wiki/Reports)
  * Individual
  * Teams
  * Age Categories

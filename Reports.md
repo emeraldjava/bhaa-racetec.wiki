@@ -33,7 +33,7 @@ Use __Preview__ to see the actual results.
 
 ![Reports](https://github.com/emeraldjava/bhaa-racetec/wiki/images/results/run-calculate-team-results.PNG)
 
-![Reports](https://github.com/emeraldjava/bhaa-racetec/wiki/images/results/women-teams-pdf.PNG)
+![Reports](https://github.com/emeraldjava/bhaa-racetec/wiki/images/results/womens-teams-pdf.PNG)
 
 ![Reports](https://github.com/emeraldjava/bhaa-racetec/wiki/images/results/men-teams.PNG)
 
@@ -41,7 +41,7 @@ Use __Preview__ to see the actual results.
 
 ![Reports](https://github.com/emeraldjava/bhaa-racetec/wiki/images/results/racemaster-export.PNG)
 
-![Reports](https://github.com/emeraldjava/bhaa-racetec/wiki/images/results/women-teams-csv.PNG)
+![Reports](https://github.com/emeraldjava/bhaa-racetec/wiki/images/results/womens-teams-csv.PNG)
 
 ![](https://github.com/emeraldjava/bhaa-racetec/wiki/images/results/dataexport-csv.PNG)
 
